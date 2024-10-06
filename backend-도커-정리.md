@@ -24,7 +24,9 @@ docker images
 
 다음 명령어를 사용하여 dibb-backend 이미지를 기반으로 컨테이너를 실행
 
+```bash
 docker run -d -p 8080:8080 --name dibb-backend dibb-backend
+```
 
 •-d: 컨테이너를 백그라운드에서 실행
 •-p 8080:8080: 호스트의 8080 포트와 컨테이너의 8080 포트를 연결
@@ -34,7 +36,9 @@ docker run -d -p 8080:8080 --name dibb-backend dibb-backend
 
 다음 명령어를 사용하여 실행 중인 컨테이너를 확인
 
+```bash
 docker ps
+```
 
 컨테이너 목록에 dibb-backend가 표시
 
@@ -42,7 +46,9 @@ docker ps
 
 컨테이너가 정상적으로 작동하고 있는지 확인하기 위해 다음 명령어로 로그를 확인
 
+```bash
 docker logs dibb-backend
+```
 
 로그를 통해 애플리케이션이 정상적으로 시작되었는지 확인할 수 있음
 
@@ -50,13 +56,17 @@ docker logs dibb-backend
 
 컨테이너를 중지하려면 다음 명령어를 사용
 
+```bash
 docker stop dibb-backend
+```
 
 ## 7. 컨테이너 제거 (선택 사항)
 
 컨테이너를 더 이상 사용하지 않으려면 다음 명령어로 컨테이너를 삭제할 수 있음
 
+```bash
 docker rm dibb-backend
+```
 
 참고 사항
 
