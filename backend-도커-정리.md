@@ -12,6 +12,10 @@ Gradle 사용 시:
 ```bash
 ./gradlew build
 ```
+테스트 없이 빌드
+```bash
+./gradlew clean build -x test
+```
 
 ## 1. Docker 이미지를 빌드
 
